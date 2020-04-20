@@ -1,1 +1,1 @@
-Welcome to the elixir_cop wiki!
+Welcome to the Elixir Community of Practice wiki!
