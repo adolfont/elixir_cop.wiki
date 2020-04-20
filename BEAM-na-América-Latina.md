@@ -14,4 +14,4 @@
 
 #### Elixir
   - [Fiqus - Cooperativa de Software](https://fiqus.coop/en/)
-    - Cidades: Buenos Aires y Villa La Angostura, Argentina
+    - Cidades: Buenos Aires y Villa La Angostura
